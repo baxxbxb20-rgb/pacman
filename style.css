@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+#info {
+    padding: 20px;
+    font-size: 20px;
+}
+
+#game {
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    background: #222;
+    position: relative;
+    border: 3px solid yellow;
+    overflow: hidden;
+}
+
+#player {
+    position: absolute;
+    font-size: 30px;
+    left: 0;
+    top: 0;
+    transition: 0.1s;
+}
+
+.food {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: yellow;
+    border-radius: 50%;
+}
+
+#gameOver {
+    margin-top: 20px;
+    font-size: 24px;
+    color: red;
+    display: none;
+}
